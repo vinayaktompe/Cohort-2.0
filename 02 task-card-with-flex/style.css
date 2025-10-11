@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+
+
+}
+
+#main{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+ flex-wrap: wrap;
+ align-items: center;
+ justify-content: center;
+
+ gap: 10px;
+
+}
+
+#cards{
+    width: 500px;
+    height: 300px;
+border: 2px solid black;
+  background: linear-gradient(to bottom, rgb(155, 225, 253),rgb(250, 250, 250)
+  , rgb(255, 255, 255));
+
+    border-radius: 15px;
+  
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-image: url(proflie1.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#cards h3{
+    color: crimson;
+}
+#cards h6{
+    color: maroon;
+}
+#cards p{
+    color: rgb(107, 7, 7);
+    text-align: center;
+}
+#cards button{
+    background-color: darkblue;
+    color: aliceblue;
+    padding: 5px 20px;
+}
